@@ -3,7 +3,7 @@
 <img width="1600" height="873" alt="IMG_7982" src="https://github.com/user-attachments/assets/841d797c-eda5-4fd7-9ead-b521e09eaa57" />
 
 
-${{\color{#35857D}\normalsize{\textsf{⊹ 𝐰𝐢𝐩 }}}}$
+${{\color{#174763}\normalsize{\textsf{⊹ 𝐰𝐢𝐩 }}}}$
 
 
 <a href="https://doctorfunkbeatdaitensai.straw.page/"><img width="70" height="70" alt="Untitled256_20260828102636" src="https://github.com/user-attachments/assets/7504bf26-02d1-45ff-8abd-b3cc01ae29a0" />
@@ -22,20 +22,7 @@ ${{\color{#35857D}\normalsize{\textsf{⊹ 𝐰𝐢𝐩 }}}}$
 
 
 
-${{\color{#35857D}\normalsize{\textsf{𝐘𝐮𝐤𝐢 ٫٫ 𝐕𝐚𝐥𝐞𝐧𝐭𝐢𝐧𝐞𝐬 ٫٫' 𝐍𝐲𝐚𝐧 '}}}}$ ✦ ${{\color{#35857D}\normalsize{\textsf{ 𝐒𝐡𝐞/𝐓𝐡𝐞𝐲 ..}}}}$
-
-
-
-<img width="60" height="60" alt="Untitled274_20260808085156" src="https://github.com/user-attachments/assets/f514ff9f-41e3-473a-959e-03baf4719027" />
-<img width="80" height="60" alt="Untitled523_20261022173542" src="https://github.com/user-attachments/assets/7a998882-ec77-44f2-8259-0d69faefe92f" />
-<img width="80" height="60" alt="Untitled523_20261022174259" src="https://github.com/user-attachments/assets/6285cfb4-37a4-4279-962d-5e720e5c57be" />
-
-
-
-<img width="70" height="70" alt="IMG_8532" src="https://github.com/user-attachments/assets/df0261c2-1f59-47f5-abe4-45c65e5bf93d" />${{\color{#35857D}\normalsize{\textsf{20 . 07 ♡ }}}}$
-
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r4eu7hkv4ingk57x7aujwbcmfi&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=35857D&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile) <img width="90" height="90" alt="586678525-103c8ffe-fb90-4097-a918-c6a977b183c6" src="https://github.com/user-attachments/assets/ff3724f1-8b7d-4f92-8579-dca7e32da416" />
-
+${{\color{#174763}\normalsize{\textsf{𝐘𝐮𝐤𝐢 ٫٫ 𝐕𝐚𝐥𝐞𝐧𝐭𝐢𝐧𝐞𝐬 ٫٫' 𝐍𝐲𝐚𝐧 '}}}}$ ✦ ${{\color{#174763}\normalsize{\textsf{ 𝐒𝐡𝐞/𝐓𝐡𝐞𝐲 ..}}}}$
 
 ![GIF image](https://github.com/user-attachments/assets/07d15c3c-b390-43a5-bdbd-9b9dfd7e4990)
+
