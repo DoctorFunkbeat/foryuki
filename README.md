@@ -3,7 +3,7 @@
 <img width="1600" height="873" alt="IMG_7982" src="https://github.com/user-attachments/assets/841d797c-eda5-4fd7-9ead-b521e09eaa57" />
 
 
-${{\color{#174763}\normalsize{\textsf{⊹ 𝐰𝐢𝐩 }}}}$
+${{\color{#174763}\normalsize{\textsf{⊹ “ 𝐈 𝐥𝐨𝐯𝐞 𝐲𝐨𝐮! 𝐊𝐢𝐧𝐝 𝐒𝐚𝐤𝐢-𝐜𝐡𝐚𝐧! 𝐌𝐲 𝐒𝐚𝐤𝐢-𝐜𝐡𝐚𝐧!! „ }}}}$
 
 
 <a href="https://doctorfunkbeatdaitensai.straw.page/"><img width="70" height="70" alt="Untitled256_20260828102636" src="https://github.com/user-attachments/assets/7504bf26-02d1-45ff-8abd-b3cc01ae29a0" />
