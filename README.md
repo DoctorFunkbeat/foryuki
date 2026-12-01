@@ -1,6 +1,7 @@
 ![GIF image](https://github.com/user-attachments/assets/07d15c3c-b390-43a5-bdbd-9b9dfd7e4990)
 
-<img width="1920" height="1088" alt="IMG_9188" src="https://github.com/user-attachments/assets/13dd4e86-7301-4324-8313-8a4eeb5a4992" />
+<img width="1600" height="873" alt="IMG_7982" src="https://github.com/user-attachments/assets/841d797c-eda5-4fd7-9ead-b521e09eaa57" />
+
 
 ${{\color{#35857D}\normalsize{\textsf{⊹ 𝐰𝐢𝐩 }}}}$
 
