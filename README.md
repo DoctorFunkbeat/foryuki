@@ -10,6 +10,8 @@ ${{\color{#174763}\normalsize{\textsf{⊹ “ 𝐈 𝐥𝐨𝐯𝐞 𝐲𝐨𝐮
 ✧
 <a href="https://decomytree.net/t/gqnw5e"><img width="70" height="70" alt="Untitled594_20261201180343" src="https://github.com/user-attachments/assets/0c1bca09-76d9-459c-a703-b06e8d8c0d69" />
 
+[𝐆𝐢𝐟𝐭𝐞𝐝 𝐟𝐫𝐨𝐦 𝐊𝐢𝐲𝐨 ♡](https://github.com/DoctorFunkbeat)
+
 
 
 
