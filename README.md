@@ -6,17 +6,7 @@
 ${{\color{#174763}\normalsize{\textsf{⊹ “ 𝐈 𝐥𝐨𝐯𝐞 𝐲𝐨𝐮! 𝐊𝐢𝐧𝐝 𝐒𝐚𝐤𝐢-𝐜𝐡𝐚𝐧! 𝐌𝐲 𝐒𝐚𝐤𝐢-𝐜𝐡𝐚𝐧!! „ }}}}$
 
 
-<a href="https://doctorfunkbeatdaitensai.straw.page/"><img width="70" height="70" alt="Untitled256_20260828102636" src="https://github.com/user-attachments/assets/7504bf26-02d1-45ff-8abd-b3cc01ae29a0" />
-✧
-<a href="https://meikahime.atabook.org/"><img width="70" height="70" alt="Untitled256_20260828102602" src="https://github.com/user-attachments/assets/7fa664ce-265b-4fae-82e6-de929b9fda9c" />
-✧
-<a href="https://en.pronouns.page/@DoctorFunkbeatt/"><img width="70" height="70" alt="Untitled256_20260828102645" src="https://github.com/user-attachments/assets/20620d86-6c8a-4b96-b360-b56c74874b86" />
-✧
-<a href="https://ibispaint.com/artist3/1989259252181890824/?type=illust&sort=new/"><img width="70" height="70" alt="Untitled256_20260828102719" src="https://github.com/user-attachments/assets/712edd8a-d985-477f-9c21-5faf2f390e23" />
-✧
-<a href="https://littlelovelystarr.straw.page/"><img width="70" height="70" alt="Untitled256_20260828102843" src="https://github.com/user-attachments/assets/8e994897-6cf2-4147-b3e9-dc191aa6a4af" />
-✧
-<a href="https://open.spotify.com/user/31r4eu7hkv4ingk57x7aujwbcmfi?si=rcm3HTUBRz67Cz4mikXEUw&utm_source=copy-link/"><img width="70" height="70" alt="Untitled256_20260828102753" src="https://github.com/user-attachments/assets/35e98dd3-1f0f-45fc-8687-83b914e49dd6" />
+<a href="https://https://alter-ego.atabook.org"><img width="70" height="70" alt="Untitled594_20261201180011" src="https://github.com/user-attachments/assets/2d9ccd6e-b8d8-40c1-b886-e08ba52de436" />
 ✧
 <a href="https://pronouns.cc/@DoctorFunkbeat/"><img width="70" height="70" alt="Untitled256_20260828110733" src="https://github.com/user-attachments/assets/a631415d-f281-4312-8446-81062dbc1f13" />
 
