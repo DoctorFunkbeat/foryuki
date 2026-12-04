@@ -6,7 +6,7 @@
 ${{\color{#174763}\normalsize{\textsf{⊹ “ 𝐈 𝐥𝐨𝐯𝐞 𝐲𝐨𝐮! 𝐊𝐢𝐧𝐝 𝐒𝐚𝐤𝐢-𝐜𝐡𝐚𝐧! 𝐌𝐲 𝐒𝐚𝐤𝐢-𝐜𝐡𝐚𝐧!! „ }}}}$
 
 
-<a href="https://https://alter-ego.atabook.org"><img width="70" height="70" alt="Untitled594_20261201180011" src="https://github.com/user-attachments/assets/2d9ccd6e-b8d8-40c1-b886-e08ba52de436" />
+<a href="https://alter-ego.atabook.org"><img width="70" height="70" alt="Untitled594_20261201180011" src="https://github.com/user-attachments/assets/2d9ccd6e-b8d8-40c1-b886-e08ba52de436" />
 ✧
 <a href="https://decomytree.net/t/gqnw5e"><img width="70" height="70" alt="Untitled594_20261201180343" src="https://github.com/user-attachments/assets/0c1bca09-76d9-459c-a703-b06e8d8c0d69" />
 
